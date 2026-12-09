@@ -23,14 +23,14 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Donghui Li(李东徽)"
   avatar           : "images/head.png"
-  bio              : "A hard-working student majoring in Computer Science"
+  bio              : "A PhD candidate majoring in Computer Science"
   location         : "Suzhou, Jiangsu, China"
-  employer         :
+  employer         : "Fei Cheng"
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=7bHD4p0AAAAJ"
   email            : "460752038@qq.com"
-  researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
-  uri              : https://donieli1102.github.io
+  researchgate     :  "https://www.researchgate.net/profile/Donghui-Li-20"
+  uri              : "https://donieli1102.github.io"
   bitbucket        :
   codepen          :
   dribbble         :
